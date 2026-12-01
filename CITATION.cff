@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the manuscript using these details."
+title: "The connected-set growth gap in regular graphs"
+type: software
+authors:
+  - name: DannyExperiments
+preferred-citation:
+  type: article
+  title: "The connected-set growth gap in regular graphs"
+  authors:
+    - name: DannyExperiments
+repository-code: "https://github.com/DannyExperiments/connected-set-gap"

@@ -1,0 +1,5 @@
+name = "connected_set_gap"
+version = "1.0.0"
+defaultTargets = ["Supporting"]
+[[lean_lib]]
+name = "Supporting"

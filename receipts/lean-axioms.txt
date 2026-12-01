@@ -1,0 +1,2 @@
+'evenFiberAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'treeBoundaryCount' depends on axioms: [propext, Quot.sound]
